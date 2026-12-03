@@ -1,0 +1,11 @@
+{
+  "updated": "sample",
+  "prices": {
+    "tomatoes": 48,
+    "onions": 12,
+    "lemons": 18,
+    "potatoes": 31,
+    "carrots": 17
+  },
+  "volume_discount_per_kg_from_10kg": 1
+}
